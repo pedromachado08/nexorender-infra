@@ -1,0 +1,23 @@
+== Testes unitarios ==
+[OK]    TMP36: 0,75 V = 25,0 C
+[OK]    ADC 1023 = 4,995 V
+[OK]    Sensor 0,00 V invalido
+[OK]    Sensor 1,90 V invalido
+[OK]    Sensor 0,74 V valido
+[OK]    27,9 C -> NORMAL
+[OK]    28,0 C -> ATENCAO
+[OK]    31,9 C -> ATENCAO
+[OK]    32,0 C -> CRITICO
+
+== Teste de integracao ==
+[OK]    24 C: NORMAL e LED verde
+[OK]    LCD mostra NORMAL
+[OK]    29 C: ATENCAO e LED amarelo
+[OK]    LCD mostra ATENCAO
+[OK]    35 C: CRITICO, LED vermelho e buzzer
+[OK]    Botao silencia o alarme
+[OK]    Volta a 24 C: NORMAL e alarme rearmado
+[OK]    ADC = 0: FALHA
+[OK]    Serial registra estado
+
+Resultado: 18 OK, 0 falha(s)
